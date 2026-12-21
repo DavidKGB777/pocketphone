@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "pocketphone",
+  "version": "${version}",
+  "name": "Pocket Phone",
+  "description": "A phone you pull out with a key and hold in your hand. Not an item. Apps: Notes, Calculator, Clock, GPS, Camera.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.pocketphone.client.PocketPhoneClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

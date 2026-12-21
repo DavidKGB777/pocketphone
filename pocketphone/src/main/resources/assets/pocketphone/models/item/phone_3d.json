@@ -1,0 +1,36 @@
+{
+  "textures": {
+    "body": "pocketphone:item/phone_body",
+    "screen": "pocketphone:item/phone_screen",
+    "particle": "pocketphone:item/phone_body"
+  },
+  "gui_light": "front",
+  "elements": [
+    {
+      "from": [5, 1, 7.4],
+      "to": [11, 14, 8.6],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#body" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#screen" },
+        "east":  { "uv": [0, 0, 2, 16],  "texture": "#body" },
+        "west":  { "uv": [0, 0, 2, 16],  "texture": "#body" },
+        "up":    { "uv": [0, 0, 16, 2],  "texture": "#body" },
+        "down":  { "uv": [0, 0, 16, 2],  "texture": "#body" }
+      }
+    },
+    {
+      "from": [5.6, 11.6, 6.9],
+      "to": [8.4, 13.4, 7.4],
+      "faces": {
+        "north": { "uv": [2, 2, 6, 6], "texture": "#body" },
+        "east":  { "uv": [0, 0, 2, 4], "texture": "#body" },
+        "west":  { "uv": [0, 0, 2, 4], "texture": "#body" },
+        "up":    { "uv": [0, 0, 4, 2], "texture": "#body" },
+        "down":  { "uv": [0, 0, 4, 2], "texture": "#body" }
+      }
+    }
+  ],
+  "display": {
+    "gui": { "rotation": [18, -32, 0], "translation": [0, 0, 0], "scale": [1.15, 1.15, 1.15] }
+  }
+}
